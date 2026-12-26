@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,300;0,6..12,800;0,6..12,900;1,6..12,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/estilos.css?v=10">
+  <link rel="stylesheet" href="css/estilos.css?v=11">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -99,7 +99,8 @@
     <a href="#inicio" class="top__logo"><img src="assets/logo/xibo-soluciones.svg" alt="Xibo Soluciones" width="105" height="46"></a>
     <button class="top__menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
     <nav class="top__nav">
-      <a href="#apps">Apps</a>
+      <a href="juegos/">Juegos</a>
+      <a href="apps/">Aplicaciones</a>
       <a href="#a-medida">A medida</a>
       <a href="#historia">Nosotros</a>
       <a href="#apps" class="btn btn--sm">Descargar</a>
@@ -161,6 +162,12 @@
   <div class="wrap">
     <h2 class="sec__t">Elegí tu app</h2>
     <p class="sec__sub">Cada app apunta a algo puntual. Entrá, probá la que te sirva y compartila si te ahorra tiempo o plata.</p>
+
+    <!-- Las dos listas completas: se arman con herramientas/catalogo.mjs -->
+    <div class="accesos">
+      <a href="juegos/"><b>Todos los juegos →</b><span>Rescate, estrategia y puzles con gatos</span></a>
+      <a href="apps/"><b>Todas las aplicaciones →</b><span>Gastos, cortes de calle, recitales, autos y más</span></a>
+    </div>
 
     <div class="apps">
 
@@ -228,28 +235,30 @@
         </div>
       </article>
 
-      <!-- Karen Cat Defense (en prueba) -->
-      <article class="app app--prueba" id="defense">
-        <span id="prueba" class="ancla"></span>
+      <!-- Karen Cat Defense -->
+      <article class="app" id="defense">
         <div class="app__head">
           <img class="app__icon" src="assets/apps/defense-icon.png" alt="" width="64" height="64">
           <div>
             <h3>Karen Cat Defense</h3>
             <p class="app__cat">Juego de estrategia</p>
           </div>
-          <span class="badge badge--test">En prueba</span>
+          <span class="badge badge--ok">Disponible</span>
         </div>
         <p class="app__desc"><b>Ratas y pájaros atacan el depósito de comida.</b> Armá tu escuadrón de gatos, mejoralos y defendé el depósito ciudad por ciudad. Un tower defense del universo Karen.</p>
         <ul class="app__feat">
           <li>Gatos con armas y mejoras</li><li>Jefes y ciudades</li><li>5 idiomas</li>
         </ul>
         <img class="app__shot" src="assets/apps/defense-shot.jpg" alt="Partida de Karen Cat Defense con gatos defendiendo el camino" loading="lazy">
-        <p class="app__req">Para probarla: <b>celular Android</b> + <b>mail de tu cuenta de Google Play</b></p>
-        <a class="btn btn--prueba" href="https://wa.me/5491164583428?text=Hola%21%20Quiero%20probar%20antes%20del%20lanzamiento%20el%20juego%20Karen%20Cat%20Defense.%20Mi%20mail%20de%20Google%20Play%20es%3A%20" target="_blank" rel="noopener">Pedir acceso de prueba</a>
+        <div class="app__acciones">
+          <a class="btn btn--descargar" href="https://play.google.com/store/apps/details?id=ar.cygosc.karencatdefense&amp;referrer=utm_source%3Dweb%26utm_medium%3Dtarjeta" target="_blank" rel="noopener">↓ Descargar gratis en Google Play</a>
+          <button class="compartir" type="button" data-titulo="Karen Cat Defense" data-url="https://play.google.com/store/apps/details?id=ar.cygosc.karencatdefense">Compartir con un amigo</button>
+        </div>
       </article>
 
       <!-- Karen Cat Ovillos (en prueba) -->
       <article class="app app--prueba" id="ovillos">
+        <span id="prueba" class="ancla"></span>
         <div class="app__head">
           <img class="app__icon" src="assets/apps/ovillos-icon.png" alt="" width="64" height="64">
           <div>
@@ -260,7 +269,7 @@
         </div>
         <p class="app__desc"><b>Karen ahora teje, y los gatos del refugio destejen.</b> Tocá al gato justo para que tire de su ovillo y deshaga el cuadro de lana. Fácil de empezar, difícil de dejar.</p>
         <ul class="app__feat">
-          <li>60 niveles</li><li>Estrellas y logros</li><li>Arturo, Manteca y Filomena</li>
+          <li>120 niveles</li><li>Estrellas y logros</li><li>Arturo, Manteca y Filomena</li>
         </ul>
         <img class="app__shot" src="assets/apps/ovillos-shot.jpg" alt="Karen tejiendo con los gatos Arturo, Filomena y Manteca" loading="lazy">
         <p class="app__req">Para probarla: <b>celular Android</b> + <b>mail de tu cuenta de Google Play</b></p>

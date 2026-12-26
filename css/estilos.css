@@ -256,3 +256,20 @@ a.ct:hover .ct__ico { background: var(--azul-claro); transform: translateY(-3px)
   .pie__in { padding-bottom: 150px; }
 }
 @media (prefers-reduced-motion: reduce) { .barra { transition: none; } }
+
+/* ===== Catálogo (/juegos/ y /apps/) y sus accesos en la portada ===== */
+.catalogo { padding-top: 36px; }
+.catalogo .app__head h2 { font-size: 1.3rem; margin: 0; }
+.catalogo .app .btn, .app__pronto { margin-top: auto; }
+.catalogo .btn--descargar { flex: none; }
+.badge--dev { background: var(--gris-1); color: var(--gris-osc); border: 1px solid var(--borde); }
+.app__pronto { margin-bottom: 0; color: var(--gris-osc); font-size: .95rem; }
+.solapas { display: flex; gap: 8px; margin-bottom: 28px; }
+.solapas a { padding: .5em 1.3em; border-radius: 999px; border: 2px solid var(--azul-osc); text-decoration: none; font-weight: var(--titulos); }
+.solapas a[aria-current] { background: var(--azul-osc); color: var(--blanco); }
+.accesos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 32px; }
+.accesos a { display: flex; flex-direction: column; padding: 18px 22px; border-radius: var(--radio); background: var(--azul-osc); color: var(--blanco); text-decoration: none; transition: background .2s; }
+.accesos a:hover { background: var(--negro); }
+.accesos b { font-size: 1.2rem; }
+.accesos span { font-size: .95rem; }
+@media (max-width: 820px) { .accesos { grid-template-columns: 1fr; } }
